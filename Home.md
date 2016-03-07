@@ -1,2 +1,2 @@
 Welcome to the Durazno wiki!
-what the fuck
+good job with your default wiki content + permissions... ?
